@@ -1,6 +1,6 @@
 #Guacamole.md
 ##Ingredients
-##Instructions
 #avocado
-#lemon
-salt
+#lime
+#salt
+##Instructions
